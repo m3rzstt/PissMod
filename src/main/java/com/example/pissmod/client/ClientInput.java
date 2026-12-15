@@ -43,7 +43,7 @@ public final class ClientInput {
                 mc.player.displayClientMessage(Component.translatable(opened
                         ? "message.pissmod.opened" : "message.pissmod.closed"), true);
                 mc.level.playLocalSound(mc.player.getX(), mc.player.getY(), mc.player.getZ(),
-                        opened ? SoundEvents.ITEM_ARMOR_EQUIP_LEATHER : SoundEvents.ITEM_ARMOR_EQUIP_GENERIC,
+                        opened ? SoundEvents.IRON_DOOR_OPEN : SoundEvents.IRON_DOOR_CLOSE,
                         SoundSource.PLAYERS, 1.8F, opened ? 0.75F : 0.9F, false);
             }
 
